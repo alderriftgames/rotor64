@@ -1,23 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Decorative fictional unarmed rotorcraft in a nighttime desert landscape">
-<defs><linearGradient id="sky" x2=".28" y2="1"><stop stop-color="#080e19"/><stop offset=".46" stop-color="#223b4a"/><stop offset=".76" stop-color="#526d70"/><stop offset="1" stop-color="#111e29"/></linearGradient><radialGradient id="halo"><stop stop-color="#d6dbca" stop-opacity=".25"/><stop offset=".4" stop-color="#a4c3c1" stop-opacity=".1"/><stop offset="1" stop-color="#a9cac0" stop-opacity="0"/></radialGradient><linearGradient id="moon" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#e8e6d0"/><stop offset="1" stop-color="#9eaaa5"/></linearGradient><linearGradient id="craft" x2=".3" y2="1"><stop stop-color="#172b39"/><stop offset=".55" stop-color="#0b1821"/><stop offset="1" stop-color="#061018"/></linearGradient><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#486371"/><stop offset=".45" stop-color="#223a48"/><stop offset="1" stop-color="#101e29"/></linearGradient><linearGradient id="sand" x2="0" y2="1"><stop stop-color="#182b35"/><stop offset="1" stop-color="#07101a"/></linearGradient><filter id="blur"><feGaussianBlur stdDeviation="14"/></filter><filter id="smallblur"><feGaussianBlur stdDeviation="3.5"/></filter><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".69" numOctaves="3" seed="64" stitchTiles="stitch"/></filter></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Decorative illustration of a fictional tandem-seat rotorcraft over a green forest, river and village at dawn">
+<defs>
+<linearGradient id="sky" x2=".25" y2="1"><stop stop-color="#0d151d"/><stop offset=".42" stop-color="#2e443c"/><stop offset=".72" stop-color="#7d8a5e"/><stop offset="1" stop-color="#1d2a1c"/></linearGradient>
+<radialGradient id="sun"><stop stop-color="#f2d49b" stop-opacity=".55"/><stop offset=".45" stop-color="#e0aa63" stop-opacity=".18"/><stop offset="1" stop-color="#e0aa63" stop-opacity="0"/></radialGradient>
+<linearGradient id="craft" x2=".25" y2="1"><stop stop-color="#55603f"/><stop offset=".55" stop-color="#39422c"/><stop offset="1" stop-color="#20271a"/></linearGradient>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#9db8bd"/><stop offset=".45" stop-color="#49636b"/><stop offset="1" stop-color="#22343c"/></linearGradient>
+<linearGradient id="sand" x2="0" y2="1"><stop stop-color="#3d5a34"/><stop offset="1" stop-color="#16220f"/></linearGradient>
+<linearGradient id="river" x2="1" y2="1"><stop stop-color="#9fc6c4"/><stop offset=".5" stop-color="#4d7d84"/><stop offset="1" stop-color="#274b55"/></linearGradient>
+<g id="pine"><path d="M0-46 L13-14 H6 L17 12 H-17 L-6-14 H-13Z"/><rect x="-2.5" y="12" width="5" height="12"/></g>
+<filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+<filter id="smallblur"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".69" numOctaves="3" seed="64" stitchTiles="stitch"/></filter>
+</defs>
 <rect width="1600" height="1000" fill="url(#sky)"/>
-<g fill="#d6e3e2" opacity=".38"><circle cx="1427" cy="116" r="1.6"/><circle cx="1335" cy="63" r="1.1"/><circle cx="1191" cy="162" r="1.3"/><circle cx="1026" cy="52" r="1.2"/><circle cx="1513" cy="274" r="1.5"/><circle cx="936" cy="143" r="1.1"/><circle cx="848" cy="78" r="1.5"/><circle cx="676" cy="152" r=".9"/><circle cx="1546" cy="54" r="1.2"/></g>
-<circle cx="1200" cy="260" r="325" fill="url(#halo)"/><circle cx="1200" cy="260" r="138" fill="url(#moon)"/><g clip-path="url(#mc)" opacity=".15" fill="#687e80"><circle cx="1147" cy="212" r="37"/><circle cx="1258" cy="290" r="54"/><circle cx="1172" cy="326" r="36"/><circle cx="1271" cy="195" r="29"/></g><defs><clipPath id="mc"><circle cx="1200" cy="260" r="138"/></clipPath></defs>
-<g filter="url(#blur)" fill="#a4b5ad" opacity=".16"><path d="M765 354 Q980 303 1322 337 T1710 355 L1600 369Q1220 370 902 380Z"/><path d="M520 460 Q1020 418 1630 438 V463 Q1050 470 610 478Z"/><path d="M800 563 Q1240 539 1640 553V574Q1180 580 700 573Z"/></g>
-<path d="M0 653 L118 620 240 627 337 569 440 625 528 607 634 648 783 584 867 630 937 610 1007 644 1113 583 1179 607 1255 562 1383 619 1494 573 1600 590V1000H0Z" fill="#233a43"/><path d="M0 739 L196 684 322 690 462 646 612 709 744 678 883 727 1048 653 1175 673 1349 631 1493 692 1600 663V1000H0Z" fill="#182b35"/><path d="M0 824Q418 738 697 784T1300 745Q1450 731 1600 762V1000H0Z" fill="url(#sand)"/>
-<!-- Original fictional unarmed rotorcraft silhouette: visual illustration only, no accurate aircraft systems. -->
-<g transform="translate(1115 425) rotate(-6)">
-<g opacity=".22" filter="url(#smallblur)"><ellipse cx="-2" cy="-74" rx="305" ry="10" fill="#b5cbd1"/></g>
-<path d="M-283-78 31-81 303-65 306-61 26-70-283-73Z" fill="#152c36" stroke="#6c8b93" stroke-width="1.3"/><path d="M-28-70 38-73 42-61-24-59Z" fill="#0b1720"/><path d="M4-68 1-35 18-35 20-68Z" fill="#0c1c26" stroke="#587580" stroke-width="1.2"/>
-<path d="M-113-2 Q-99-32-47-42 L37-42 Q69-40 93-20 L136 5 Q150 15 178 16 L282 10 299-9 308-10 311 45 294 45 276 28 133 37 Q106 45 79 63 Q48 77-30 76 L-83 70 Q-117 65-135 42 -148 23-113-2Z" fill="url(#craft)" stroke="#65818b" stroke-width="1.8"/>
-<path d="M-114 1 Q-98-25-57-31 L-23-31-20 18-126 16Z" fill="url(#glass)" stroke="#7a9397" stroke-opacity=".65" stroke-width="1.4"/><path d="M-15-31 27-31Q58-30 76-8L82 17-12 18Z" fill="url(#glass)" stroke="#7a9397" stroke-opacity=".65" stroke-width="1.4"/><path d="M-20-31-21 19M80-7 91 39M-128 17-113 44" fill="none" stroke="#06111a" stroke-width="4"/>
-<path d="M-31 21 85 20-17 29-125 24" fill="#607e87" opacity=".16"/><path d="M-125 38Q-107 61-30 67 35 68 70 57" stroke="#66838b" stroke-width="1.1" fill="none" opacity=".5"/>
-<path d="M-77 72-65 93 68 91 80 63M-17 76-11 93" stroke="#0c1a23" stroke-width="6" fill="none"/><path d="M-99 94 95 93 112 86" stroke="#192f39" stroke-width="6" fill="none" stroke-linecap="round"/>
-<path d="M302 14 322 3 318 31 302 23Z" fill="#1c3340" stroke="#7a9093" stroke-width="1.1"/><g opacity=".56" stroke="#243e4b" fill="none"><circle cx="310" cy="15" r="27" stroke-dasharray="30 60"/><path d="M310-13 310 43M284 15 337 15" stroke-width="2"/></g>
-<circle cx="290" cy="-5" r="3" fill="#b9d8c3"/><circle cx="290" cy="-5" r="10" fill="#8ad9bc" opacity=".35" filter="url(#smallblur)"/><circle cx="-108" cy="54" r="2.2" fill="#efc68c"/>
+<circle cx="1240" cy="560" r="430" fill="url(#sun)"/><circle cx="1240" cy="560" r="72" fill="#eed3a0" opacity=".85"/>
+<g fill="#e8ecd9" opacity=".35"><circle cx="1427" cy="96" r="1.6"/><circle cx="1191" cy="142" r="1.3"/><circle cx="936" cy="123" r="1.1"/><circle cx="676" cy="132" r=".9"/><circle cx="1546" cy="54" r="1.2"/></g>
+<!-- forested hills and mountain edge -->
+<path d="M0 640 L130 555 260 610 380 530 500 600 640 560 800 625 960 545 1110 605 1260 535 1400 600 1600 550 V1000 H0Z" fill="#24382c"/>
+<path d="M0 725 L210 655 360 690 540 625 720 695 920 635 1120 700 1330 640 1600 690 V1000 H0Z" fill="#2c4630"/>
+<!-- forest floor, fields and winding river -->
+<path d="M0 810 Q420 735 760 780 T1600 760 V1000 H0Z" fill="url(#sand)"/>
+<path d="M120 1000 Q430 880 700 845 Q1010 805 1240 825 T1600 790 L1600 838 Q1280 872 1010 858 Q700 888 470 945 T250 1000Z" fill="url(#river)" opacity=".9"/>
+<path d="M120 1000 Q430 880 700 845 Q1010 805 1240 825 T1600 790" fill="none" stroke="#d7ece7" stroke-width="3" opacity=".45"/>
+<g opacity=".85"><path d="M930 850 L1090 838 1115 868 955 882Z" fill="#6d8448"/><path d="M1130 836 L1280 828 1298 856 1150 866Z" fill="#7d9250"/><path d="M970 892 L1140 878 1165 908 995 924Z" fill="#5c743d"/></g>
+<!-- pine stands -->
+<g fill="#1c3320">
+<use href="#pine" transform="translate(90 790) scale(1.5)"/><use href="#pine" transform="translate(150 805) scale(1.9)"/><use href="#pine" transform="translate(225 788) scale(1.3)"/><use href="#pine" transform="translate(300 812) scale(2.1)"/><use href="#pine" transform="translate(390 792) scale(1.4)"/><use href="#pine" transform="translate(470 818) scale(1.8)"/><use href="#pine" transform="translate(560 795) scale(1.25)"/><use href="#pine" transform="translate(640 820) scale(1.7)"/>
+<use href="#pine" transform="translate(760 800) scale(1.35)"/><use href="#pine" transform="translate(835 822) scale(1.8)"/><use href="#pine" transform="translate(1215 800) scale(1.3)"/><use href="#pine" transform="translate(1545 795) scale(1.9)"/><use href="#pine" transform="translate(1480 820) scale(1.4)"/>
 </g>
-<!-- Distant fictional hangar lights and dry ground; no real installation or target. -->
-<g opacity=".8"><path d="M1310 771 1310 744 1350 718 1430 719 1470 746 1470 772Z" fill="#12232e"/><path d="M1331 771V750H1448V771" fill="#8d8468" opacity=".22"/><path d="M1482 775H1538V755L1512 742 1482 757Z" fill="#14232c"/><g fill="#eac390"><circle cx="1327" cy="768" r="2.6"/><circle cx="1466" cy="769" r="2.6"/><circle cx="1510" cy="767" r="2.2"/></g><path d="M1330 776 1209 801 1410 791 1430 777Z" fill="#d9bd7e" opacity=".08" filter="url(#smallblur)"/></g>
-<path d="M0 882Q300 812 625 862L1047 895Q1373 851 1600 884V1000H0Z" fill="#0a141d"/><rect width="1600" height="1000" opacity=".045" filter="url(#grain)"/>
+<g fill="#2a4a2b" opacity=".9">
+<use href="#pine" transform="translate(120 845) scale(2.4)"/><use href="#pine" transform="translate(520 855) scale(2.2)"/><use href="#pine" transform="translate(705 850) scale(2.5)"/><use href="#pine" transform="translate(900 845) scale(2.1)"/><use href="#pine" transform="translate(1510 855) scale(2.4)"/>
+</g>
+<!-- village: pitched roofs and church steeple -->
+<g>
+<g fill="#4a4234"><rect x="1300" y="760" width="58" height="34"/><rect x="1372" y="768" width="48" height="28"/><rect x="1440" y="758" width="62" height="36"/></g>
+<g fill="#2c2a26"><path d="M1292 762 L1329 736 L1366 762Z"/><path d="M1366 770 L1396 748 L1426 770Z"/><path d="M1432 760 L1471 732 L1510 760Z"/></g>
+<rect x="1238" y="742" width="34" height="54" fill="#5a5344"/><path d="M1232 744 L1255 692 L1278 744Z" fill="#242822"/><rect x="1251" y="676" width="7" height="24" fill="#242822"/>
+<g fill="#f0c27c"><rect x="1316" y="772" width="7" height="9"/><rect x="1388" y="778" width="6" height="8"/><rect x="1462" y="770" width="7" height="9"/><rect x="1251" y="758" width="8" height="12"/></g>
+<path d="M1225 800 h320 v10 h-320Z" fill="#23301f"/>
+</g>
+<!-- Original fictional tandem-seat rotorcraft: illustration only, no real aircraft markings or systems. -->
+<g transform="translate(1085 430) rotate(-4)">
+<ellipse cx="0" cy="-128" rx="360" ry="13" fill="#d8dec9" opacity=".20" filter="url(#smallblur)"/>
+<path d="M-352-132 L352-122 L354-117 L-350-124Z" fill="#1d2417" opacity=".8"/>
+<path d="M-14-124 h34 l6 34 h-46Z" fill="#2b331f"/>
+<ellipse cx="3" cy="-140" rx="52" ry="24" fill="#465136" stroke="#77815c" stroke-width="1.5"/>
+<path d="M-250 18 Q-238-18-178-34 L-96-52 Q-58-58-18-44 L70-30 Q120-22 190-8 L330 8 L352-38 L382-40 L390 34 L356 36 L330 22 L120 40 Q70 58 10 66 L-150 62 Q-220 56-250 18Z" fill="url(#craft)" stroke="#8b956f" stroke-width="1.8"/>
+<!-- stepped tandem canopy -->
+<path d="M-232 6 Q-218-24-172-34 L-128-40 L-118 14 L-224 18Z" fill="url(#glass)" stroke="#aebf9d" stroke-opacity=".6"/>
+<path d="M-112-42 L-40-50 Q2-48 28-24 L38 14 L-108 15Z" fill="url(#glass)" stroke="#aebf9d" stroke-opacity=".6"/>
+<path d="M-118-40 L-112 15 M-170-35 L-164 16" stroke="#1c2315" stroke-width="5"/>
+<!-- cheek fairings, engine nacelle, stub wing and pod -->
+<path d="M-205 30 Q-120 18-30 26 L-24 52 Q-130 60-198 50Z" fill="#333d26" opacity=".9"/>
+<path d="M58-38 Q150-44 196-24 L192 2 Q110 8 62-6Z" fill="#424d31" stroke="#77815c"/>
+<circle cx="70" cy="-22" r="17" fill="#232a1a"/><circle cx="70" cy="-22" r="8" fill="#10150c"/>
+<path d="M38 22 L150 14 L188 34 L70 48Z" fill="#39442b" stroke="#77815c"/>
+<path d="M96 44 h118 q22 4 20 18 q-2 14-24 15 h-112 q-18-2-18-16 q0-14 16-17Z" fill="#2e3722" stroke="#77815c"/>
+<circle cx="226" cy="60" r="13" fill="#1d2416"/><g fill="#0e120a"><circle cx="221" cy="55" r="3"/><circle cx="231" cy="55" r="3"/><circle cx="226" cy="65" r="3"/></g>
+<!-- nose sensor turret and chin housing -->
+<circle cx="-238" cy="42" r="24" fill="#39442b" stroke="#77815c"/><circle cx="-250" cy="42" r="10" fill="#141a12"/><circle cx="-253" cy="39" r="4" fill="#9fc4c9"/>
+<path d="M-196 62 h64 l10 20 h-84Z" fill="#2b331f"/>
+<!-- gear -->
+<path d="M-120 62 L-102 108 M60 58 L84 106" stroke="#1c2315" stroke-width="8"/>
+<circle cx="-98" cy="116" r="19" fill="#151a10"/><circle cx="-98" cy="116" r="8" fill="#4a5438"/>
+<circle cx="90" cy="114" r="21" fill="#151a10"/><circle cx="90" cy="114" r="9" fill="#4a5438"/>
+<path d="M332 24 L356 66" stroke="#1c2315" stroke-width="6"/><circle cx="360" cy="72" r="10" fill="#151a10"/>
+<!-- tail rotor blur -->
+<g opacity=".5" stroke="#20271a" fill="none"><circle cx="372" cy="-2" r="42" stroke-dasharray="44 88"/><path d="M372-46 V42 M330-2 H414" stroke-width="3"/></g>
+<circle cx="196" cy="30" r="3.5" fill="#e06a4f"/><circle cx="-228" cy="8" r="3" fill="#f0c27c"/>
+</g>
+<path d="M0 925 Q360 865 760 900 L1600 890 V1000 H0Z" fill="#101a0d"/>
+<rect width="1600" height="1000" opacity=".04" filter="url(#grain)"/>
 </svg>
-
